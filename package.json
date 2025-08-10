@@ -1,0 +1,39 @@
+{
+  "name": "node-typescript-graphql",
+  "version": "1.0.0",
+  "description": "TypeScript and GraphQL have become more popularized in recent years. If you’re looking to use TypeScript and GraphQL in your projects, check out this course with software engineer Ademusoyo Awosika-Olumo. Ademusoyo helps you advance your understanding of both GraphQL and TypeScript—covering the fundamentals and showing how they integrate, both on the client side and the server side. After covering these important fundamentals, Ademusoyo shows you how to build a server using TypeScript and GraphQL.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "nodemon --watch src -e ts --exec ts-node src/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gajusp/server-typescript-graphql.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gajusp/server-typescript-graphql/issues"
+  },
+  "homepage": "https://github.com/gajusp/server-typescript-graphql#readme",
+  "dependencies": {
+    "apollo-server-express": "^3.12.1",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "graphql": "^16.8.1",
+    "reflect-metadata": "^0.1.13",
+    "type-graphql": "^2.0.0-beta.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/graphql": "^14.5.0",
+    "@types/node": "^20.11.19",
+    "apollo-server-core": "^3.13.0",
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}
